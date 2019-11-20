@@ -105,7 +105,7 @@ When you're finished merge the sequip release branch as follows:
    $ git checkout master
    $ git merge --no-ff -m "Merges release-0.1 branch into master" release-0.1
    $ git tag -a -m "Tags sequip 0.1 release" sequip-0.1
-   $ git push origin 0.1
+   $ git push origin sequip-0.1
       # Now merge release branch back to develop...
    $ git checkout develop
    $ git merge --no-ff -m "Merges release-0.1 branch into develop" release-0.1
@@ -141,7 +141,7 @@ finishing procedure is just like a release:
     $ git merge --no-ff hotfix-0.04
     $ git push
     $ git tag -a -m "Tags sequip 0.04 release" sequip-0.04
-    $ git push origin 0.04
+    $ git push origin sequip-0.04
     $ git checkout develop              
     $ git merge --no-ff hotfix-0.04
     $ git push
